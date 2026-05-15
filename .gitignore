@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.claude/
+.venv/
+venv/
+.env
+.streamlit/secrets.toml
+streamlit.log
+streamlit_smoke.*.log
+.DS_Store
+*.tmp
